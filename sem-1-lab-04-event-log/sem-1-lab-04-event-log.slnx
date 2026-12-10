@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="sem-1-lab-04-event-log/sem-1-lab-04-event-log.csproj">
+    <BuildType Project="Release" />
+  </Project>
+  <Project Path="sem-1-lab-04-tests/sem-1-lab-04-tests.csproj" Id="7d09f12b-f8de-4f33-aab6-c760dd782136">
+    <BuildType Project="Release" />
+  </Project>
+</Solution>
